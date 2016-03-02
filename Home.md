@@ -1,4 +1,4 @@
-Welcome to the kicad-source-mirror wiki!
+The purpose of this fork is to introduce MySQL-ODBC footprint library "plugin" (since "plugin" is really misused in this sense, because actual "plugins" are supposed to be external to an application and shouldn't require source changes in the main app...) 
 
 How to contribute
 -----------------
